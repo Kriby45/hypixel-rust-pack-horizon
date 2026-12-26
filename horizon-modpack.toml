@@ -1,0 +1,27 @@
+format = 1
+id = "hypixel_rust_pack"
+name = "Hypixel Rust Pack"
+version = "1.0.0"
+description = "Four mods for Hypixel SkyBlock in one install: Hypixel Quality Life, Dungeon Explorer, HypixelPackAdaptable and Mod Menu."
+authors = ["Kriby45"]
+game = "26.4.1"
+
+[[mods]]
+id = "hql"
+version = "1.0.1"
+sha256 = "b25df0d385a224e5df867ca22b93090c090f3c368489001ecdfb282459d7f1c2"
+
+[[mods]]
+id = "dungeon"
+version = "0.1.2-beta"
+sha256 = "5035f05b6eb3364e06c188cac47cd5d988eda99f25cef5af3a830349c8569364"
+
+[[mods]]
+id = "hpa"
+version = "1.0.1"
+sha256 = "7f0035f1217510ca6c0919a8e6cd89ad2c8527db056dffa7a9212261887350e1"
+
+[[mods]]
+id = "modmenu_unofficial"
+version = "1.0.0"
+sha256 = "2f028638503f062be92229156f2eaaadf12198aaad8a42d42b963b01cde69473"
