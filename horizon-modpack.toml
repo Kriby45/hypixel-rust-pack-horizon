@@ -1,27 +1,32 @@
 format = 1
 id = "hypixel_rust_pack"
 name = "Hypixel Rust Pack"
-version = "1.0.0"
-description = "Four mods for Hypixel SkyBlock in one install: Hypixel Quality Life, Dungeon Explorer, HypixelPackAdaptable and Mod Menu."
+version = "1.1.0"
+description = "Five mods by Kriby45 in one install: Hypixel Quality Life, Dungeon Explorer, HypixelPackAdaptable, Mod Menu and Skin Cubes."
 authors = ["Kriby45"]
 game = "26.4.1"
 
 [[mods]]
 id = "hql"
-version = "1.0.1"
-sha256 = "b25df0d385a224e5df867ca22b93090c090f3c368489001ecdfb282459d7f1c2"
+version = "1.1.0"
+sha256 = "f2b988852cdc7833aa5619a6e30b48a2f6904c097cb47ece2840a939e0f67088"
 
 [[mods]]
 id = "dungeon"
-version = "0.1.2-beta"
-sha256 = "5035f05b6eb3364e06c188cac47cd5d988eda99f25cef5af3a830349c8569364"
+version = "1.0.0"
+sha256 = "9c9d8bd113ab3c1681b43343bf30058ff971700e5470696c2121b2a87c4ec7e0"
 
 [[mods]]
 id = "hpa"
-version = "1.0.1"
-sha256 = "7f0035f1217510ca6c0919a8e6cd89ad2c8527db056dffa7a9212261887350e1"
+version = "1.0.2"
+sha256 = "7ded7b898145cc7fb53606e20ada52fccb027a1aa377a809d9d278c2b967b388"
 
 [[mods]]
 id = "modmenu_unofficial"
+version = "1.0.1"
+sha256 = "ee01cee589c4e0d63da9d8458552ed543038b29a137018805cf526744befcf38"
+
+[[mods]]
+id = "skin_cubes"
 version = "1.0.0"
-sha256 = "2f028638503f062be92229156f2eaaadf12198aaad8a42d42b963b01cde69473"
+sha256 = "5cf7690114b3dc0dcb3e3d93680d1490793bdb3e03977fb53acc3b38d9058da4"

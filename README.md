@@ -1,11 +1,12 @@
 # Hypixel Rust Pack
 
-The four Hypixel SkyBlock mods by Kriby45 in one install:
+The five mods by Kriby45 in one install:
 
 - **Hypixel Quality Life - (HQL)** (`hql`): items and recipes, storage, prices, a HUD, events and help for each skill;
 - **Dungeon Explorer** (`dungeon`): map, secrets and score, solvers, timers and chest values for the Catacombs;
 - **HypixelPackAdaptable - (HPA)** (`hpa`): lets the resource packs made for Catharsis change how SkyBlock looks;
-- **Mod Menu - (Unofficial)** (`modmenu_unofficial`): a list of your mods and their settings.
+- **Mod Menu - (Unofficial)** (`modmenu_unofficial`): a list of your mods and their settings;
+- **Skin Cubes** (`skin_cubes`): the outer layer of skins as solid cubes.
 
 Each mod is its own registry project, with its own page, source, licence and credits. The pack only installs them, pinned by version and checksum. It holds **no resource pack** and changes no setting.
 
